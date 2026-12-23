@@ -1,11 +1,12 @@
-def FIND_WS = '''
-def root = new File(jenkins.model.Jenkins.get().rootDir, 'workspace')
-def name = jenkinsProject.name
-def ws = (root.listFiles() ?: []).findAll { d ->
+def JENKINS_DIR = env.JENKINS_HOME ?: '/var/lib/jenkins'
+def FIND_WS = """
+def base = new File('${JENKINS_DIR}/workspace')
+def name = '${env.JOB_NAME}'
+def ws = (base.listFiles() ?: []).findAll { d ->
     d.isDirectory() && (d.name == name || d.name ==~ (name + '@[0-9]+')) &&
     (new File(d, 'Linux').isDirectory() || new File(d, 'Windows').isDirectory())
 }.max { it.lastModified() }
-'''
+"""
 
 def OS_SCRIPT = FIND_WS + '''
 if (!ws) return ['(run the job once to load the repository)']
