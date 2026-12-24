@@ -16,7 +16,7 @@ mkdir -p "$WORK/pure-ftpd"
 tar -xzf "$WORK/pure-ftpd.tar.gz" -C "$WORK/pure-ftpd" --strip-components=1
 cd "$WORK/pure-ftpd"
 
-export CFLAGS="-O2 -std=gnu17"
+export CFLAGS="-O2 -std=gnu11"
 ./configure --prefix=/usr/local --sysconfdir=/etc/pure-ftpd --with-tls --with-puredb --with-virtualchroot
 make -j"$(nproc)"
 make install

@@ -117,6 +117,10 @@ SCRIPT
 
 chmod 0755 /usr/local/sbin/ftp-tls-cert /usr/local/sbin/ftp-apply-config /usr/local/sbin/ftp-user
 
+for tool in ftp-tls-cert ftp-apply-config ftp-user; do
+  ln -sf "/usr/local/sbin/$tool" "/usr/sbin/$tool"
+done
+
 if command -v firewall-cmd >/dev/null && systemctl is-active --quiet firewalld; then
   firewall-cmd --permanent --add-port=21/tcp
   firewall-cmd --permanent --add-port=30000-30100/tcp

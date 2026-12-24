@@ -17,7 +17,7 @@ mkdir -p "$WORK/proftpd"
 tar -xzf "$WORK/proftpd.tar.gz" -C "$WORK/proftpd" --strip-components=1
 cd "$WORK/proftpd"
 
-export CFLAGS="-O2 -std=gnu17"
+export CFLAGS="-O2 -std=gnu11"
 ./configure --prefix=/usr/local --sysconfdir=/etc/proftpd --localstatedir=/run/proftpd \
   --with-modules=mod_tls --enable-openssl --disable-auth-pam --disable-ident
 make -j"$(nproc)"
