@@ -5,3 +5,10 @@
 2026-12-24 12:58	build #5	proftpd-rocky	ami-0ebf1484c7270a380	ftp=ProFTPD version=1.3.9g openssl=3.5.10
 2026-12-24 12:58	build #5	proftpd-suse	ami-0279bf1306debdc94	ftp=ProFTPD version=1.3.9g openssl=3.5.0
 2026-12-24 12:58	build #5	proftpd-ubuntu	ami-0d527e501be59c060	ftp=ProFTPD version=1.3.9g openssl=3.0.13
+2026-12-24 13:31	build #6	pureftpd-alma	ami-044b79ddd06a7f7c1	ftp=Pure-FTPd version=1.0.55 openssl=3.5.10
+2026-12-24 13:31	build #6	pureftpd-debian	ami-042f0b099d9059e00	ftp=Pure-FTPd version=1.0.55 openssl=3.5.10
+2026-12-24 13:31	build #6	pureftpd-fedora	ami-00e11d2556e1fd9ec	ftp=Pure-FTPd version=1.0.55 openssl=3.5.9
+2026-12-24 13:31	build #6	pureftpd-rhel	ami-0acbf725640a9005e	ftp=Pure-FTPd version=1.0.55 openssl=3.5.10
+2026-12-24 13:31	build #6	pureftpd-rocky	ami-0083aabe73bc627f4	ftp=Pure-FTPd version=1.0.55 openssl=3.5.10
+2026-12-24 13:31	build #6	pureftpd-suse	ami-079d84d8b1ff2700b	ftp=Pure-FTPd version=1.0.55 openssl=3.5.0
+2026-12-24 13:31	build #6	pureftpd-ubuntu	ami-0c0f9be672f6c6dd8	ftp=Pure-FTPd version=1.0.55 openssl=3.0.13
