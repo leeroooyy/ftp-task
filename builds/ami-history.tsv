@@ -1,0 +1,7 @@
+2026-12-24 12:58	build #5	proftpd-alma	ami-0e104a61ae1e0d6dd	ftp=ProFTPD version=1.3.9g openssl=3.5.10
+2026-12-24 12:58	build #5	proftpd-debian	ami-0499c233d260b5238	ftp=ProFTPD version=1.3.9g openssl=3.5.10
+2026-12-24 12:58	build #5	proftpd-fedora	ami-016fa760396012866	ftp=ProFTPD version=1.3.9g openssl=3.5.9
+2026-12-24 12:58	build #5	proftpd-rhel	ami-047a002351b08de01	ftp=ProFTPD version=1.3.9g openssl=3.5.10
+2026-12-24 12:58	build #5	proftpd-rocky	ami-0ebf1484c7270a380	ftp=ProFTPD version=1.3.9g openssl=3.5.10
+2026-12-24 12:58	build #5	proftpd-suse	ami-0279bf1306debdc94	ftp=ProFTPD version=1.3.9g openssl=3.5.0
+2026-12-24 12:58	build #5	proftpd-ubuntu	ami-0d527e501be59c060	ftp=ProFTPD version=1.3.9g openssl=3.0.13
