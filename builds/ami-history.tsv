@@ -12,3 +12,10 @@
 2026-12-24 13:31	build #6	pureftpd-rocky	ami-0083aabe73bc627f4	ftp=Pure-FTPd version=1.0.55 openssl=3.5.10
 2026-12-24 13:31	build #6	pureftpd-suse	ami-079d84d8b1ff2700b	ftp=Pure-FTPd version=1.0.55 openssl=3.5.0
 2026-12-24 13:31	build #6	pureftpd-ubuntu	ami-0c0f9be672f6c6dd8	ftp=Pure-FTPd version=1.0.55 openssl=3.0.13
+2026-12-28 13:55	build #10	vsftpd-alma	ami-0cba172e505cdffbf	ftp=vsftpd version=3.0.5 openssl=3.5.10
+2026-12-28 13:55	build #10	vsftpd-debian	ami-02adccd44703ffb46	ftp=vsftpd version=3.0.5 openssl=3.5.10
+2026-12-28 13:55	build #10	vsftpd-fedora	ami-0fe959ca011262af0	ftp=vsftpd version=3.0.5 openssl=3.5.9
+2026-12-28 13:55	build #10	vsftpd-rhel	ami-0371ed4b611530bab	ftp=vsftpd version=3.0.5 openssl=3.5.10
+2026-12-28 13:55	build #10	vsftpd-rocky	ami-04ef31f4b4d143f4e	ftp=vsftpd version=3.0.5 openssl=3.5.10
+2026-12-28 13:55	build #10	vsftpd-suse	ami-023855d2a72326162	ftp=vsftpd version=3.0.5 openssl=3.5.0
+2026-12-28 13:55	build #10	vsftpd-ubuntu	ami-06f03ca3048f3d339	ftp=vsftpd version=3.0.5 openssl=3.0.13
