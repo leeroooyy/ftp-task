@@ -131,7 +131,7 @@ pipeline {
             }
         }
 
-return (dir.listFiles() ?: []).findAll { it.isDirectory() && !(it.name in ['common', 'files']) && !it.name.contains('@') }*.name.sort()        stage('Validate') {
+        stage('Validate') {
             when { expression { env.SKIP_BUILD != '1' } }
             steps {
                 script {
@@ -151,12 +151,13 @@ return (dir.listFiles() ?: []).findAll { it.isDirectory() && !(it.name in ['comm
                 script {
                     def branches = [:]
                     selectedTemplates().each { name, path ->
-                    branches[name] = {
-                         stage(name) {
-                             catchError(buildResult: 'FAILURE', stageResult: 'FAILURE') {
-                                   runPacker(path, 'build -color=false -timestamp-ui', name)
-                             }
-                         }
+                        branches[name] = {
+                            stage(name) {
+                                catchError(buildResult: 'FAILURE', stageResult: 'FAILURE') {
+                                    runPacker(path, 'build -color=false -timestamp-ui', name)
+                                }
+                            }
+                        }
                     }
                     branches.failFast = false
                     parallel branches
