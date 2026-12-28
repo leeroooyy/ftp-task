@@ -16,7 +16,7 @@ return ws.listFiles().findAll { it.isDirectory() && it.name in ['Linux', 'Window
 def SERVICE_SCRIPT = FIND_WS + '''
 if (!ws || !OS) return []
 def dir = new File(ws, OS)
-return (dir.listFiles() ?: []).findAll { it.isDirectory() && !(it.name in ['common', 'files']) }*.name.sort()
+return (dir.listFiles() ?: []).findAll { it.isDirectory() && !(it.name in ['common', 'files']) && !it.name.contains('@') }*.name.sort()
 '''
 
 def TEMPLATE_SCRIPT = FIND_WS + '''

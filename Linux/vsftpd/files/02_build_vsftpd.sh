@@ -34,6 +34,9 @@ cd "$WORK/vsftpd"
 sed -i 's/^#undef VSF_BUILD_SSL/#define VSF_BUILD_SSL/' builddefs.h
 grep -E 'VSF_BUILD_(SSL|PAM)' builddefs.h
 
+sed -i 's/^    e_login_result = vsf_privop_do_login(p_sess, &password_str);/    vsf_sysutil_default_sig(kVSFSysUtilSigCHLD);\n&\n    vsf_sysutil_install_sighandler(kVSFSysUtilSigCHLD, handle_sigchld, 0, 1);/' twoprocess.c
+grep -A2 'vsf_sysutil_default_sig(kVSFSysUtilSigCHLD)' twoprocess.c
+
 make CFLAGS="-O2 -fPIE -fstack-protector-strong -std=gnu99 -Wall -D_FORTIFY_SOURCE=2" \
      LIBS="-lpam -lcap -lcrypt -lssl -lcrypto"
 install -m 0755 vsftpd /usr/local/sbin/vsftpd
